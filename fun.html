@@ -1,55 +1,71 @@
 <!DOCTYPE html>
 <html>
+
 <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <title>else(?)</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
+
 <body>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About Me</a>
-    <a href="fun.html">else(?)</a>
-</nav>
-
-<div class="container">
-
-    <h1 class="title">Things That Make Me SOo Happy</h1>
-    <hr class="firstline">
-
-    <!-- music -->
-    <section class="music">
-        <h2>Listening to Music</h2>
-
-        <div class="music-card">
-            <p><strong>My Favorite Song:</strong></p>
-            <p>Bilal Indrajaya - Niscaya</p>
-
-            <a href="https://www.youtube.com/" target="_blank">
-            Find your favorite song here!
-            </a>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Portofolio Brigita</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="fun.html">Else</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-    </section>
+    </nav>
+
+    <div class="container mt-5">
+
+        <h1 class="title">Things That Make Me SOo Happy</h1>
+
+        <!-- music -->
+        <div class="card mt-4 p-3">
+            <h5>Listening to Music</h5>
+            <p>Bilal Indrajaya - Niscaya</p>
+            <a href="https://www.youtube.com/" class="btn btn-dark">Find Song</a>
+        </div>
 
 
-    <!-- pictures -->
-    <section class="pictures">
-        <h2>Taking Pictures</h2>
+        <!-- pictures -->
+        <h2 class="mt-4">Taking Pictures</h2>
         <p>I love capturing aesthetic moments SO Much > < </p>
 
-        <div class="gallery">
-            <img src="foto1.jpeg" alt="crescent moon">
-            <img src="foto2.jpeg" alt="scenic street">
-            <img src="foto3.jpeg" alt="airport sunset">
-            <img src="foto4.jpeg" alt="trees beach">
-            <img src="foto5.jpeg" alt="coastal beach">
-            <img src="foto6.jpeg" alt="beautiful beach">
-            <img src="foto7.jpeg" alt="city crescent">
-            <img src="foto8.jpeg" alt="moon sunset">
-        </div>
-    </section>
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <img src="foto1.jpeg" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <img src="foto2.jpeg" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <img src="foto3.jpeg" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <img src="foto4.jpeg" class="img-fluid rounded">
+                    </div>
+                </div>
 
-</div>
+    </div>
 
 </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
 </html>
